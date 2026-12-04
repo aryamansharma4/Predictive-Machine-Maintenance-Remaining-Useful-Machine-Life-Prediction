@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turbofan RUL Predictor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Turbofan Predictive Maintenance (RUL)</h1>
+
+    <section class="card controls">
+      <div>
+        <label for="engineSelect">Pick Test Engine:</label>
+        <select id="engineSelect"></select>
+        <button id="predictEngineBtn">Predict Engine</button>
+      </div>
+      <div class="divider">OR</div>
+      <div>
+        <label for="csvFile">Upload Engine CSV:</label>
+        <input type="file" id="csvFile" accept=".csv,.txt" />
+        <button id="predictCsvBtn">Predict CSV</button>
+      </div>
+    </section>
+
+    <p id="errorBox" class="error hidden"></p>
+
+    <section id="resultCard" class="card result hidden">
+      <div>
+        <span class="label">Predicted RUL</span>
+        <h2 id="rulValue">-- cycles</h2>
+      </div>
+      <div>
+        <span class="label">Health Status</span>
+        <span id="statusBadge" class="badge">--</span>
+      </div>
+      <div>
+        <span class="label">Active Model</span>
+        <strong id="modelName">--</strong>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="chart-header">
+        <h3>Sensor Trend</h3>
+        <select id="sensorSelect"></select>
+      </div>
+      <canvas id="sensorChart" height="100"></canvas>
+    </section>
+
+    <section class="card">
+      <h3>Model Benchmark Results (FD001 Test Set)</h3>
+      <table id="metricsTable">
+        <thead>
+          <tr><th>Model</th><th>RMSE</th><th>MAE</th><th>NASA Score</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <div class="chart-header">
+        <h3>Model Evaluator — Test Set Diagnostics</h3>
+        <button id="runEvalBtn">Run Evaluator</button>
+      </div>
+
+      <div id="evalStats" class="eval-grid"></div>
+
+      <div class="eval-charts">
+        <div>
+          <h4>True vs Predicted RUL (All Test Engines)</h4>
+          <canvas id="evalScatterChart" height="120"></canvas>
+        </div>
+      </div>
+
+      <div class="eval-tables">
+        <div>
+          <h4>Health Status Confusion Matrix (Rows: True, Cols: Predicted)</h4>
+          <table id="confusionTable">
+            <thead>
+              <tr><th>True \ Pred</th><th>Green</th><th>Yellow</th><th>Red</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div>
+          <h4>Top 5 Largest-Error Engines</h4>
+          <table id="worstEnginesTable">
+            <thead>
+              <tr><th>Engine</th><th>True RUL</th><th>Pred RUL</th><th>Error</th><th>Status</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,1195 @@
+{
+  "dataset": "test_FD001.txt",
+  "num_engines": 100,
+  "rul_capped": true,
+  "rul_cap": 125,
+  "active_best_model": "lstm",
+  "summary": [
+    {
+      "model": "lstm",
+      "rmse": 13.956,
+      "mae": 10.5253,
+      "nasa_score": 350.59,
+      "r2": 0.8787,
+      "mean_error": 4.1408,
+      "max_abs_error": 40.16,
+      "within_10_pct": 64.0,
+      "early_count": 35,
+      "late_count": 65,
+      "status_accuracy_pct": 92.0,
+      "red_recall_pct": 69.23
+    },
+    {
+      "model": "xgboost",
+      "rmse": 17.139,
+      "mae": 12.3831,
+      "nasa_score": 866.68,
+      "r2": 0.8171,
+      "mean_error": 3.8726,
+      "max_abs_error": 57.42,
+      "within_10_pct": 57.0,
+      "early_count": 37,
+      "late_count": 63,
+      "status_accuracy_pct": 91.0,
+      "red_recall_pct": 84.62
+    },
+    {
+      "model": "random_forest",
+      "rmse": 17.3905,
+      "mae": 12.8379,
+      "nasa_score": 784.16,
+      "r2": 0.8117,
+      "mean_error": 4.4832,
+      "max_abs_error": 55.2,
+      "within_10_pct": 54.0,
+      "early_count": 33,
+      "late_count": 67,
+      "status_accuracy_pct": 92.0,
+      "red_recall_pct": 84.62
+    },
+    {
+      "model": "linear_regression",
+      "rmse": 17.7047,
+      "mae": 14.2587,
+      "nasa_score": 679.82,
+      "r2": 0.8048,
+      "mean_error": 3.5748,
+      "max_abs_error": 51.62,
+      "within_10_pct": 43.0,
+      "early_count": 40,
+      "late_count": 60,
+      "status_accuracy_pct": 88.0,
+      "red_recall_pct": 69.23
+    }
+  ],
+  "best_model_metrics": {
+    "model": "lstm",
+    "rmse": 13.956,
+    "mae": 10.5253,
+    "nasa_score": 350.59,
+    "r2": 0.8787,
+    "mean_error": 4.1408,
+    "max_abs_error": 40.16,
+    "within_10_pct": 64.0,
+    "early_count": 35,
+    "late_count": 65,
+    "status_accuracy_pct": 92.0,
+    "red_recall_pct": 69.23
+  },
+  "status_labels": [
+    "green",
+    "yellow",
+    "red"
+  ],
+  "confusion_matrix": {
+    "green": {
+      "green": 69,
+      "yellow": 1,
+      "red": 0
+    },
+    "yellow": {
+      "green": 1,
+      "yellow": 14,
+      "red": 2
+    },
+    "red": {
+      "green": 0,
+      "yellow": 4,
+      "red": 9
+    }
+  },
+  "worst_engines": [
+    {
+      "unit_id": 79,
+      "cycles": 101,
+      "true_rul": 63.0,
+      "best_model_pred": 103.16,
+      "best_model_error": 40.16,
+      "true_status": "green",
+      "best_model_status": "green"
+    },
+    {
+      "unit_id": 67,
+      "cycles": 71,
+      "true_rul": 77.0,
+      "best_model_pred": 115.63,
+      "best_model_error": 38.63,
+      "true_status": "green",
+      "best_model_status": "green"
+    },
+    {
+      "unit_id": 93,
+      "cycles": 244,
+      "true_rul": 85.0,
+      "best_model_pred": 52.56,
+      "best_model_error": -32.44,
+      "true_status": "green",
+      "best_model_status": "green"
+    },
+    {
+      "unit_id": 30,
+      "cycles": 143,
+      "true_rul": 115.0,
+      "best_model_pred": 84.81,
+      "best_model_error": -30.19,
+      "true_status": "green",
+      "best_model_status": "green"
+    },
+    {
+      "unit_id": 12,
+      "cycles": 217,
+      "true_rul": 124.0,
+      "best_model_pred": 94.45,
+      "best_model_error": -29.55,
+      "true_status": "green",
+      "best_model_status": "green"
+    },
+    {
+      "unit_id": 86,
+      "cycles": 110,
+      "true_rul": 89.0,
+      "best_model_pred": 117.2,
+      "best_model_error": 28.2,
+      "true_status": "green",
+      "best_model_status": "green"
+    },
+    {
+      "unit_id": 15,
+      "cycles": 76,
+      "true_rul": 83.0,
+      "best_model_pred": 110.85,
+      "best_model_error": 27.85,
+      "true_status": "green",
+      "best_model_status": "green"
+    },
+    {
+      "unit_id": 16,
+      "cycles": 113,
+      "true_rul": 84.0,
+      "best_model_pred": 110.82,
+      "best_model_error": 26.82,
+      "true_status": "green",
+      "best_model_status": "green"
+    },
+    {
+      "unit_id": 11,
+      "cycles": 83,
+      "true_rul": 97.0,
+      "best_model_pred": 71.36,
+      "best_model_error": -25.64,
+      "true_status": "green",
+      "best_model_status": "green"
+    },
+    {
+      "unit_id": 45,
+      "cycles": 152,
+      "true_rul": 114.0,
+      "best_model_pred": 88.68,
+      "best_model_error": -25.32,
+      "true_status": "green",
+      "best_model_status": "green"
+    }
+  ],
+  "per_engine": [
+    {
+      "unit_id": 1,
+      "cycles": 31,
+      "true_rul": 112.0,
+      "best_model_pred": 119.57,
+      "best_model_error": 7.57,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 2,
+      "cycles": 49,
+      "true_rul": 98.0,
+      "best_model_pred": 119.62,
+      "best_model_error": 21.62,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 3,
+      "cycles": 126,
+      "true_rul": 69.0,
+      "best_model_pred": 50.06,
+      "best_model_error": -18.94,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 4,
+      "cycles": 106,
+      "true_rul": 82.0,
+      "best_model_pred": 86.99,
+      "best_model_error": 4.99,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 5,
+      "cycles": 98,
+      "true_rul": 91.0,
+      "best_model_pred": 102.41,
+      "best_model_error": 11.41,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 6,
+      "cycles": 105,
+      "true_rul": 93.0,
+      "best_model_pred": 117.83,
+      "best_model_error": 24.83,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 7,
+      "cycles": 160,
+      "true_rul": 91.0,
+      "best_model_pred": 95.85,
+      "best_model_error": 4.85,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 8,
+      "cycles": 166,
+      "true_rul": 95.0,
+      "best_model_pred": 87.89,
+      "best_model_error": -7.11,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 9,
+      "cycles": 55,
+      "true_rul": 111.0,
+      "best_model_pred": 119.6,
+      "best_model_error": 8.6,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 10,
+      "cycles": 192,
+      "true_rul": 96.0,
+      "best_model_pred": 112.4,
+      "best_model_error": 16.4,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 11,
+      "cycles": 83,
+      "true_rul": 97.0,
+      "best_model_pred": 71.36,
+      "best_model_error": -25.64,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 12,
+      "cycles": 217,
+      "true_rul": 124.0,
+      "best_model_pred": 94.45,
+      "best_model_error": -29.55,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 13,
+      "cycles": 195,
+      "true_rul": 95.0,
+      "best_model_pred": 88.84,
+      "best_model_error": -6.16,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 14,
+      "cycles": 46,
+      "true_rul": 107.0,
+      "best_model_pred": 106.23,
+      "best_model_error": -0.77,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 15,
+      "cycles": 76,
+      "true_rul": 83.0,
+      "best_model_pred": 110.85,
+      "best_model_error": 27.85,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 16,
+      "cycles": 113,
+      "true_rul": 84.0,
+      "best_model_pred": 110.82,
+      "best_model_error": 26.82,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 17,
+      "cycles": 165,
+      "true_rul": 50.0,
+      "best_model_pred": 49.96,
+      "best_model_error": -0.04,
+      "true_status": "green",
+      "best_model_status": "yellow",
+      "status_match": false
+    },
+    {
+      "unit_id": 18,
+      "cycles": 133,
+      "true_rul": 28.0,
+      "best_model_pred": 31.76,
+      "best_model_error": 3.76,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 19,
+      "cycles": 135,
+      "true_rul": 87.0,
+      "best_model_pred": 77.98,
+      "best_model_error": -9.02,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 20,
+      "cycles": 184,
+      "true_rul": 16.0,
+      "best_model_pred": 19.63,
+      "best_model_error": 3.63,
+      "true_status": "red",
+      "best_model_status": "red",
+      "status_match": true
+    },
+    {
+      "unit_id": 21,
+      "cycles": 148,
+      "true_rul": 57.0,
+      "best_model_pred": 72.32,
+      "best_model_error": 15.32,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 22,
+      "cycles": 39,
+      "true_rul": 111.0,
+      "best_model_pred": 119.63,
+      "best_model_error": 8.63,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 23,
+      "cycles": 130,
+      "true_rul": 113.0,
+      "best_model_pred": 119.64,
+      "best_model_error": 6.64,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 24,
+      "cycles": 186,
+      "true_rul": 20.0,
+      "best_model_pred": 21.41,
+      "best_model_error": 1.41,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 25,
+      "cycles": 48,
+      "true_rul": 125.0,
+      "best_model_pred": 115.63,
+      "best_model_error": -9.37,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 26,
+      "cycles": 76,
+      "true_rul": 119.0,
+      "best_model_pred": 116.37,
+      "best_model_error": -2.63,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 27,
+      "cycles": 140,
+      "true_rul": 66.0,
+      "best_model_pred": 86.49,
+      "best_model_error": 20.49,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 28,
+      "cycles": 158,
+      "true_rul": 97.0,
+      "best_model_pred": 119.4,
+      "best_model_error": 22.4,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 29,
+      "cycles": 171,
+      "true_rul": 90.0,
+      "best_model_pred": 112.09,
+      "best_model_error": 22.09,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 30,
+      "cycles": 143,
+      "true_rul": 115.0,
+      "best_model_pred": 84.81,
+      "best_model_error": -30.19,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 31,
+      "cycles": 196,
+      "true_rul": 8.0,
+      "best_model_pred": 12.97,
+      "best_model_error": 4.97,
+      "true_status": "red",
+      "best_model_status": "red",
+      "status_match": true
+    },
+    {
+      "unit_id": 32,
+      "cycles": 145,
+      "true_rul": 48.0,
+      "best_model_pred": 51.08,
+      "best_model_error": 3.08,
+      "true_status": "yellow",
+      "best_model_status": "green",
+      "status_match": false
+    },
+    {
+      "unit_id": 33,
+      "cycles": 50,
+      "true_rul": 106.0,
+      "best_model_pred": 116.27,
+      "best_model_error": 10.27,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 34,
+      "cycles": 203,
+      "true_rul": 7.0,
+      "best_model_pred": 7.8,
+      "best_model_error": 0.8,
+      "true_status": "red",
+      "best_model_status": "red",
+      "status_match": true
+    },
+    {
+      "unit_id": 35,
+      "cycles": 198,
+      "true_rul": 11.0,
+      "best_model_pred": 15.09,
+      "best_model_error": 4.09,
+      "true_status": "red",
+      "best_model_status": "red",
+      "status_match": true
+    },
+    {
+      "unit_id": 36,
+      "cycles": 126,
+      "true_rul": 19.0,
+      "best_model_pred": 29.99,
+      "best_model_error": 10.99,
+      "true_status": "red",
+      "best_model_status": "yellow",
+      "status_match": false
+    },
+    {
+      "unit_id": 37,
+      "cycles": 121,
+      "true_rul": 21.0,
+      "best_model_pred": 32.74,
+      "best_model_error": 11.74,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 38,
+      "cycles": 125,
+      "true_rul": 50.0,
+      "best_model_pred": 60.35,
+      "best_model_error": 10.35,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 39,
+      "cycles": 37,
+      "true_rul": 125.0,
+      "best_model_pred": 119.61,
+      "best_model_error": -5.39,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 40,
+      "cycles": 133,
+      "true_rul": 28.0,
+      "best_model_pred": 41.12,
+      "best_model_error": 13.12,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 41,
+      "cycles": 123,
+      "true_rul": 18.0,
+      "best_model_pred": 26.15,
+      "best_model_error": 8.15,
+      "true_status": "red",
+      "best_model_status": "yellow",
+      "status_match": false
+    },
+    {
+      "unit_id": 42,
+      "cycles": 156,
+      "true_rul": 10.0,
+      "best_model_pred": 11.05,
+      "best_model_error": 1.05,
+      "true_status": "red",
+      "best_model_status": "red",
+      "status_match": true
+    },
+    {
+      "unit_id": 43,
+      "cycles": 172,
+      "true_rul": 59.0,
+      "best_model_pred": 52.59,
+      "best_model_error": -6.41,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 44,
+      "cycles": 54,
+      "true_rul": 109.0,
+      "best_model_pred": 116.68,
+      "best_model_error": 7.68,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 45,
+      "cycles": 152,
+      "true_rul": 114.0,
+      "best_model_pred": 88.68,
+      "best_model_error": -25.32,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 46,
+      "cycles": 146,
+      "true_rul": 47.0,
+      "best_model_pred": 44.99,
+      "best_model_error": -2.01,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 47,
+      "cycles": 73,
+      "true_rul": 125.0,
+      "best_model_pred": 116.01,
+      "best_model_error": -8.99,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 48,
+      "cycles": 78,
+      "true_rul": 92.0,
+      "best_model_pred": 82.07,
+      "best_model_error": -9.93,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 49,
+      "cycles": 303,
+      "true_rul": 21.0,
+      "best_model_pred": 18.1,
+      "best_model_error": -2.9,
+      "true_status": "yellow",
+      "best_model_status": "red",
+      "status_match": false
+    },
+    {
+      "unit_id": 50,
+      "cycles": 74,
+      "true_rul": 79.0,
+      "best_model_pred": 82.29,
+      "best_model_error": 3.29,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 51,
+      "cycles": 144,
+      "true_rul": 114.0,
+      "best_model_pred": 119.1,
+      "best_model_error": 5.1,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 52,
+      "cycles": 189,
+      "true_rul": 29.0,
+      "best_model_pred": 37.64,
+      "best_model_error": 8.64,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 53,
+      "cycles": 164,
+      "true_rul": 26.0,
+      "best_model_pred": 36.31,
+      "best_model_error": 10.31,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 54,
+      "cycles": 121,
+      "true_rul": 97.0,
+      "best_model_pred": 119.34,
+      "best_model_error": 22.34,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 55,
+      "cycles": 113,
+      "true_rul": 125.0,
+      "best_model_pred": 115.06,
+      "best_model_error": -9.94,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 56,
+      "cycles": 136,
+      "true_rul": 15.0,
+      "best_model_pred": 20.51,
+      "best_model_error": 5.51,
+      "true_status": "red",
+      "best_model_status": "yellow",
+      "status_match": false
+    },
+    {
+      "unit_id": 57,
+      "cycles": 160,
+      "true_rul": 103.0,
+      "best_model_pred": 105.87,
+      "best_model_error": 2.87,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 58,
+      "cycles": 176,
+      "true_rul": 37.0,
+      "best_model_pred": 43.56,
+      "best_model_error": 6.56,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 59,
+      "cycles": 94,
+      "true_rul": 114.0,
+      "best_model_pred": 119.08,
+      "best_model_error": 5.08,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 60,
+      "cycles": 147,
+      "true_rul": 100.0,
+      "best_model_pred": 118.58,
+      "best_model_error": 18.58,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 61,
+      "cycles": 159,
+      "true_rul": 21.0,
+      "best_model_pred": 20.89,
+      "best_model_error": -0.11,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 62,
+      "cycles": 232,
+      "true_rul": 54.0,
+      "best_model_pred": 51.82,
+      "best_model_error": -2.18,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 63,
+      "cycles": 155,
+      "true_rul": 72.0,
+      "best_model_pred": 66.98,
+      "best_model_error": -5.02,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 64,
+      "cycles": 168,
+      "true_rul": 28.0,
+      "best_model_pred": 30.43,
+      "best_model_error": 2.43,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 65,
+      "cycles": 71,
+      "true_rul": 125.0,
+      "best_model_pred": 119.55,
+      "best_model_error": -5.45,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 66,
+      "cycles": 147,
+      "true_rul": 14.0,
+      "best_model_pred": 20.94,
+      "best_model_error": 6.94,
+      "true_status": "red",
+      "best_model_status": "yellow",
+      "status_match": false
+    },
+    {
+      "unit_id": 67,
+      "cycles": 71,
+      "true_rul": 77.0,
+      "best_model_pred": 115.63,
+      "best_model_error": 38.63,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 68,
+      "cycles": 187,
+      "true_rul": 8.0,
+      "best_model_pred": 13.4,
+      "best_model_error": 5.4,
+      "true_status": "red",
+      "best_model_status": "red",
+      "status_match": true
+    },
+    {
+      "unit_id": 69,
+      "cycles": 54,
+      "true_rul": 121.0,
+      "best_model_pred": 119.65,
+      "best_model_error": -1.35,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 70,
+      "cycles": 152,
+      "true_rul": 94.0,
+      "best_model_pred": 110.49,
+      "best_model_error": 16.49,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 71,
+      "cycles": 68,
+      "true_rul": 118.0,
+      "best_model_pred": 117.0,
+      "best_model_error": -1.0,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 72,
+      "cycles": 131,
+      "true_rul": 50.0,
+      "best_model_pred": 69.1,
+      "best_model_error": 19.1,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 73,
+      "cycles": 112,
+      "true_rul": 125.0,
+      "best_model_pred": 115.76,
+      "best_model_error": -9.24,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 74,
+      "cycles": 137,
+      "true_rul": 125.0,
+      "best_model_pred": 116.48,
+      "best_model_error": -8.52,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 75,
+      "cycles": 88,
+      "true_rul": 113.0,
+      "best_model_pred": 113.35,
+      "best_model_error": 0.35,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 76,
+      "cycles": 205,
+      "true_rul": 10.0,
+      "best_model_pred": 11.72,
+      "best_model_error": 1.72,
+      "true_status": "red",
+      "best_model_status": "red",
+      "status_match": true
+    },
+    {
+      "unit_id": 77,
+      "cycles": 162,
+      "true_rul": 34.0,
+      "best_model_pred": 28.01,
+      "best_model_error": -5.99,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 78,
+      "cycles": 72,
+      "true_rul": 107.0,
+      "best_model_pred": 119.69,
+      "best_model_error": 12.69,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 79,
+      "cycles": 101,
+      "true_rul": 63.0,
+      "best_model_pred": 103.16,
+      "best_model_error": 40.16,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 80,
+      "cycles": 133,
+      "true_rul": 90.0,
+      "best_model_pred": 112.66,
+      "best_model_error": 22.66,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 81,
+      "cycles": 213,
+      "true_rul": 8.0,
+      "best_model_pred": 9.91,
+      "best_model_error": 1.91,
+      "true_status": "red",
+      "best_model_status": "red",
+      "status_match": true
+    },
+    {
+      "unit_id": 82,
+      "cycles": 162,
+      "true_rul": 9.0,
+      "best_model_pred": 10.8,
+      "best_model_error": 1.8,
+      "true_status": "red",
+      "best_model_status": "red",
+      "status_match": true
+    },
+    {
+      "unit_id": 83,
+      "cycles": 73,
+      "true_rul": 125.0,
+      "best_model_pred": 118.87,
+      "best_model_error": -6.13,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 84,
+      "cycles": 172,
+      "true_rul": 58.0,
+      "best_model_pred": 77.32,
+      "best_model_error": 19.32,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 85,
+      "cycles": 34,
+      "true_rul": 118.0,
+      "best_model_pred": 119.65,
+      "best_model_error": 1.65,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 86,
+      "cycles": 110,
+      "true_rul": 89.0,
+      "best_model_pred": 117.2,
+      "best_model_error": 28.2,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 87,
+      "cycles": 56,
+      "true_rul": 116.0,
+      "best_model_pred": 119.32,
+      "best_model_error": 3.32,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 88,
+      "cycles": 68,
+      "true_rul": 115.0,
+      "best_model_pred": 119.03,
+      "best_model_error": 4.03,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 89,
+      "cycles": 177,
+      "true_rul": 125.0,
+      "best_model_pred": 119.39,
+      "best_model_error": -5.61,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 90,
+      "cycles": 146,
+      "true_rul": 28.0,
+      "best_model_pred": 33.67,
+      "best_model_error": 5.67,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 91,
+      "cycles": 234,
+      "true_rul": 38.0,
+      "best_model_pred": 30.7,
+      "best_model_error": -7.3,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 92,
+      "cycles": 150,
+      "true_rul": 20.0,
+      "best_model_pred": 28.63,
+      "best_model_error": 8.63,
+      "true_status": "yellow",
+      "best_model_status": "yellow",
+      "status_match": true
+    },
+    {
+      "unit_id": 93,
+      "cycles": 244,
+      "true_rul": 85.0,
+      "best_model_pred": 52.56,
+      "best_model_error": -32.44,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 94,
+      "cycles": 133,
+      "true_rul": 55.0,
+      "best_model_pred": 73.2,
+      "best_model_error": 18.2,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 95,
+      "cycles": 89,
+      "true_rul": 125.0,
+      "best_model_pred": 118.72,
+      "best_model_error": -6.28,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 96,
+      "cycles": 97,
+      "true_rul": 125.0,
+      "best_model_pred": 113.55,
+      "best_model_error": -11.45,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 97,
+      "cycles": 134,
+      "true_rul": 82.0,
+      "best_model_pred": 102.42,
+      "best_model_error": 20.42,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 98,
+      "cycles": 121,
+      "true_rul": 59.0,
+      "best_model_pred": 76.28,
+      "best_model_error": 17.28,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 99,
+      "cycles": 97,
+      "true_rul": 117.0,
+      "best_model_pred": 119.47,
+      "best_model_error": 2.47,
+      "true_status": "green",
+      "best_model_status": "green",
+      "status_match": true
+    },
+    {
+      "unit_id": 100,
+      "cycles": 198,
+      "true_rul": 20.0,
+      "best_model_pred": 19.14,
+      "best_model_error": -0.86,
+      "true_status": "yellow",
+      "best_model_status": "red",
+      "status_match": false
+    }
+  ]
+}

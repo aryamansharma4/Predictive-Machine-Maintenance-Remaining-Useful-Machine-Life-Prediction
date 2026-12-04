@@ -1,0 +1,5 @@
+model,rmse,mae,nasa_score
+lstm,13.956,10.5253,350.59
+xgboost,17.139,12.3831,866.68
+random_forest,17.3905,12.8379,784.16
+linear_regression,17.7047,14.2587,679.82

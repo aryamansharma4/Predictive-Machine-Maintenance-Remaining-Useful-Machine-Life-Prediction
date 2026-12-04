@@ -1,0 +1,5 @@
+model,rmse,mae,nasa_score,r2,mean_error,max_abs_error,within_10_pct,early_count,late_count,status_accuracy_pct,red_recall_pct
+lstm,13.956,10.5253,350.59,0.8787,4.1408,40.16,64.0,35,65,92.0,69.23
+xgboost,17.139,12.3831,866.68,0.8171,3.8726,57.42,57.0,37,63,91.0,84.62
+random_forest,17.3905,12.8379,784.16,0.8117,4.4832,55.2,54.0,33,67,92.0,84.62
+linear_regression,17.7047,14.2587,679.82,0.8048,3.5748,51.62,43.0,40,60,88.0,69.23
